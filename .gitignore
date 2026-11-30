@@ -1,0 +1,22 @@
+# Le site fabriqué : on ne le versionne pas, il se reconstruit avec « python3 construire.py »
+site/
+
+# Fichiers du système et de Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Secrets et fichiers lourds : ne jamais les suivre
+.env
+.env.*
+*.jks
+*.keystore
+local.properties
+*.apk
+*.aab
+
+# Les originaux d'Edouard (plusieurs Go) restent hors du dépôt
+originaux/
+*.zip
+*.cr3
+*.arw

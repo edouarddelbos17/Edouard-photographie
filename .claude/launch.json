@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site-edouard",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["construire.py", "--servir", "8137"],
+      "port": 8137
+    }
+  ]
+}

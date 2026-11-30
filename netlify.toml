@@ -1,0 +1,23 @@
+# Réglages lus par Netlify (l'hébergeur) à chaque mise en ligne.
+
+[build]
+  command = "python3 construire.py"   # Netlify fabrique le site lui-même à partir de src/
+  publish = "site"                     # dossier à mettre en ligne
+
+# Durée pendant laquelle le navigateur des visiteurs garde les fichiers en mémoire
+# (en secondes). Plus c'est long, plus les visites suivantes sont rapides.
+[[headers]]
+  for = "/polices/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"   # 1 an : les polices ne changent jamais
+
+[[headers]]
+  for = "/photos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"                # 1 semaine
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
