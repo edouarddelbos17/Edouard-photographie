@@ -33,16 +33,16 @@ Puis ouvrir <http://localhost:8000>. Après une modification, relancer la comman
 
 Ouvrir le fichier de la page dans `src/pages/`, changer le texte, relancer `construire.py`.
 
-Textes d'exemple du modèle Pixieset encore en place, **à remplacer par ceux d'Edouard** :
+Les textes d'Edouard ont été mis en place le 1er décembre 2026 (Accueil, Portrait,
+Automobile, Concert, Contact ; partie « Areas of work » retirée de la page À propos).
+Textes d'exemple du modèle Pixieset **encore en place** :
 
-- Accueil : les 5 paragraphes en anglais
-- À propos : la partie « Areas of work » et ses trois boutons « View gallery »
-- Contact : titre, paragraphe, « Vancouver, Canada », e-mail et téléphone
-- Portrait, Concert : paragraphe d'introduction
-- Paysage : « Featured love stories »
-- Automobile : paragraphe « This is a paragraph… », et la citation d'Andy Warhol
+- Paysage : la petite ligne « Featured love stories »
+- Sports : la petite ligne « Explore my work »
 - Porsche, McLaren, Ferrari et Lamborghini : paragraphe « This is a paragraph… »
-- Sports : « Explore my work »
+
+Typographie : mettre une espace insécable (caractère U+00A0) avant `! ? : ;`, comme en
+français imprimé, pour que la ponctuation ne passe jamais seule à la ligne.
 
 ## Ajouter, retirer ou réordonner des photos
 
@@ -117,7 +117,7 @@ Tous les comptes sont **au nom d'Edouard** ; Carlos y est invité comme collabor
 
 La page `src/pages/mentions-legales.html` est rédigée pour un portfolio **personnel, non
 professionnel** : nom de l'éditeur, hébergeur, droit d'auteur, droit à l'image, RGPD.
-Le contact passe par le formulaire, donc aucune adresse e-mail n'est publiée.
+L'e-mail et le téléphone d'Edouard sont affichés sur la page Contact, à sa demande.
 
 - Si Edouard facture des prestations, il faut y ajouter son adresse, son téléphone et son SIRET.
 - Le site ne dépose aucun cookie et n'appelle aucun service extérieur : pas besoin de bandeau

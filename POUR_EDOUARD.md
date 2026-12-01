@@ -38,18 +38,14 @@ au bout d'un an : c'est ce que promet la page Mentions légales.
 - la photo de football qui sert de vignette sur la page Sports (nommée `_13` sur Pixieset)
 - les photos de la galerie **Football**, vide pour l'instant
 
-**Les textes**, pour remplacer ceux du modèle Pixieset (encore en anglais) :
+**Les derniers textes.** Tes textes du PDF sont en place. Il reste du texte du modèle
+Pixieset, en anglais, à ces endroits :
 
 | Page | Texte à écrire |
 |---|---|
-| Accueil | une ou deux phrases pour chacune des 5 galeries |
-| À propos | la partie « Areas of work » : un titre et trois services (ou dis-nous de la supprimer) |
-| Contact | un titre, une phrase d'accroche, et les coordonnées que tu veux afficher (ville, e-mail, téléphone) |
-| Portrait, Concert, Automobile | un paragraphe d'introduction |
 | Paysage | la petite ligne au-dessus du titre (« Featured love stories ») |
 | Sports | la petite ligne au-dessus du titre (« Explore my work ») |
-| Porsche, McLaren, Ferrari et Lamborghini | une ou deux phrases par page |
-| Automobile | garder ou changer la citation d'Andy Warhol |
+| Porsche, McLaren, Ferrari et Lamborghini | une ou deux phrases par page (ou dis-nous de retirer le paragraphe) |
 
 ## 4. Vérifier deux points légaux
 

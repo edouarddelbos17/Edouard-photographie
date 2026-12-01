@@ -20,3 +20,6 @@ originaux/
 *.zip
 *.cr3
 *.arw
+
+# Le journal des prompts reste en local : on ne le pousse plus sur GitHub
+historique_prompts.md
